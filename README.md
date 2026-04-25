@@ -130,7 +130,7 @@ Flink configs are managed via `SET` statements in SQL files. Key configs:
 ### Requirements
 
 - Flink 1.20+
-- Kubernetes with flink-k8s-operator installed
+- Kubernetes with flink-kubernetes-operator 1.10.0+ installed (1.14.0 recommended)
 - Java 11+
 - Maven 3.6+
 
@@ -266,7 +266,7 @@ Flink 配置通过 SQL 文件中的 `SET` 语句管理。关键配置：
 ### 环境要求
 
 - Flink 1.20+
-- Kubernetes 集群（已安装 flink-k8s-operator）
+- Kubernetes 集群（已安装 flink-kubernetes-operator 1.10.0+，推荐 1.14.0）
 - Java 11+
 - Maven 3.6+
 
